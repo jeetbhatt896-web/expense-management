@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Yearly Report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h1>Yearly Report</h1>
+
+<div class="links">
+<a href="index.html">Dashboard</a>
+<a href="monthly.html">Monthly</a>
+<a href="yearly.html">Yearly</a>
+<a href="transactions.html">Transactions</a>
+</div>
+</nav>
+
+<div class="container">
+
+<div class="years">
+
+<button onclick="filterYear(2026)">2026</button>
+<button onclick="filterYear(2025)">2025</button>
+<button onclick="filterYear(2024)">2024</button>
+<button onclick="filterYear(2023)">2023</button>
+<button onclick="filterYear(2022)">2022</button>
+<button onclick="filterYear(2021)">2021</button>
+<button onclick="filterYear(2020)">2020</button>
+
+</div>
+
+<div id="yearlyResult"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
